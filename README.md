@@ -28,7 +28,7 @@ Delete the old Wix A record(s) and the `www → pointing.wixdns.net` CNAME, then
 Wait a few hours, then back in **Settings → Pages** tick **Enforce HTTPS**.
 
 ## 3. Turn on the contact form (one time)
-The form sends to smartpychotherapyclinic@gmail.com through FormSubmit (free, no account).
+The form sends to smartpsychotherapyclinic@gmail.com through FormSubmit (free, no account).
 After the site is live, submit the form once yourself. FormSubmit emails that inbox a confirmation link; click it. After that every message arrives by email.
 
 ## Editing
