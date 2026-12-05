@@ -610,6 +610,7 @@ h1 em,h2 em{font-family:var(--display);font-style:italic;font-weight:400;font-si
 .page-hero a:not(.btn),.about-hero a:not(.btn){color:#fff}
 .page-hero .btn,.about-hero .btn{background:var(--coral);border-color:var(--coral);color:var(--plum)}
 .page-hero .btn:hover,.about-hero .btn:hover{background:#f39d80;border-color:#f39d80}
+.page-hero .crumbs,.page-hero .crumbs a,.page-hero .crumbs span,.about-hero .crumbs,.about-hero .crumbs a{color:#eadff7}
 .page-hero .btn-ghost,.about-hero .btn-ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
 
 /* cards */
