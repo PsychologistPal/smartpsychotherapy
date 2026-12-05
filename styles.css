@@ -636,3 +636,5 @@ h1 em,h2 em{font-family:var(--display);font-style:italic;font-weight:400;font-si
 /* header: identical to homepage */
 #menu .btn,#menu .btn-sm{padding:.65em 1.25em;font-size:.88rem;font-weight:600}
 .brand small{letter-spacing:0}
+.issue-card{text-decoration:none;color:inherit;display:flex;flex-direction:column}.issue-card h3{margin-top:0;color:var(--plum)}.issue-card .more{margin-top:auto;font-weight:600;color:var(--plum-2)}
+@media (max-width:860px){.issue-grid{grid-template-columns:1fr}}
