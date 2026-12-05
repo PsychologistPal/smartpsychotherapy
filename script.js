@@ -94,3 +94,16 @@
   ['c-cat','c-dcc','c-cs','c-ind','c-wk'].forEach(function(id){$(id).addEventListener('input',run);$(id).addEventListener('change',run)});
   run();
 })();
+
+/* sticky "book a free call" button on phones */
+(function(){
+  if (/\/(contact|thank-you)\//.test(location.pathname)) return;
+  var home = document.querySelector('.brand'); if (!home) return;
+  var base = home.getAttribute('href').replace(/index\.html$/, '');
+  var fa = document.documentElement.lang === 'fa';
+  var a = document.createElement('a');
+  a.className = 'sticky-book';
+  a.href = base + 'contact/index.html#book';
+  a.textContent = fa ? 'رزرو تماس رایگان ۱۵ دقیقه‌ای' : 'Book a free 15-min call';
+  document.body.appendChild(a);
+})();
