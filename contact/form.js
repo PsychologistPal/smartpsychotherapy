@@ -4,7 +4,7 @@
   if (!form) return;
   var ENDPOINT = 'https://formsubmit.co/ajax/smartpsychotherapyclinic@gmail.com';
   var status = form.querySelector('.form-status');
-  form.addEventListener('submit', function (e) {
+  document.addEventListener('submit', function (e) { if (e.target !== form) return; e.stopImmediatePropagation();
     e.preventDefault();
     status.style.color = ''; status.textContent = '';
     var bad = [].filter.call(form.querySelectorAll('[required]'), function (el) { return !el.value.trim() || (el.type === 'email' && !/^\S+@\S+\.\S+$/.test(el.value)); });
@@ -30,5 +30,5 @@
         status.style.color = '#b00020';
         status.textContent = 'Sorry, your message could not be sent. Please email smartpsychotherapyclinic@gmail.com directly.';
       });
-  });
+  }, true);
 })();
