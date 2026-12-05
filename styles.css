@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=DM+Sans:wght@400;500;600;700&display=swap");
 /* Smart Psychotherapy Clinic — v5
    Type: Plus Jakarta Sans (UI/headings) + Cormorant Garamond italic (accents) + Vazirmatn (Farsi)
    Colour: warm white, deep plum, lavender (logo), sand */
@@ -562,3 +563,64 @@ h1 em,h2 em{font-family:var(--display);font-style:normal;font-weight:600;font-si
 .statement{font-family:var(--display);font-weight:500}
 .sm-letter{font-family:var(--display);font-weight:600}
 .btn{font-family:var(--display);font-weight:500;letter-spacing:0}
+
+/* ===== v10: match the new homepage (Fraunces + DM Sans, violet hero, plum header, white base) ===== */
+:root{
+  --bg:#ffffff; --sand:#f1eaf9; --lav:#f1eaf9; --paper:#ffffff; --white:#fff;
+  --plum:#2a1838; --plum-2:#4b2d6b; --violet:#5b3a8c; --lilac:#c9b3ea;
+  --coral:#ee8a6b; --coral-2:#d96c4c; --gold:#f3c26b; --ink:#231b2b; --muted:#5e5468; --line:#e6dfee;
+  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --display:"Fraunces",Georgia,serif; --accent:"Fraunces",Georgia,serif; --hand:"DM Sans",system-ui,sans-serif;
+}
+body{background:#fff;font-family:var(--sans)}
+h1,h2{font-family:var(--display);font-weight:400;letter-spacing:-.02em;line-height:1.06}
+h1{font-size:clamp(2.6rem,5.4vw,4.6rem)}
+h2{font-size:clamp(2rem,3.8vw,3.1rem)}
+h3{font-family:var(--sans);font-weight:600;letter-spacing:-.01em}
+h1 em,h2 em{font-family:var(--display);font-style:italic;font-weight:400;font-size:1em;line-height:inherit;color:var(--coral-2)}
+.eyebrow{font-family:var(--sans);font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--coral-2);margin-bottom:.8rem}
+
+/* buttons */
+.btn{font-family:var(--sans);font-weight:600;letter-spacing:0;background:var(--plum);border-color:var(--plum);color:#fff;padding:1em 1.8em}
+.btn:hover{background:var(--plum-2);border-color:var(--plum-2);color:#fff}
+.btn-ghost{background:transparent;color:var(--plum);border:2px solid var(--plum)}
+.btn-ghost:hover{background:var(--plum);color:#fff}
+.btn-light{background:var(--coral);border-color:var(--coral);color:var(--plum)}
+.btn-light:hover{background:#f39d80;border-color:#f39d80;color:var(--plum)}
+
+/* header */
+.site-header,.site-header.scrolled{background:var(--plum);border-bottom:0;backdrop-filter:none;-webkit-backdrop-filter:none}
+.nav{height:76px}
+.brand,.brand span{color:#fff;font-family:var(--sans);font-weight:700;font-size:1.05rem;letter-spacing:-.01em}
+.brand small{font-family:var(--sans);font-size:.75rem;font-weight:500;color:#cdb8e0}
+.brand img{background:#fff;border-radius:50%;padding:3px;width:42px;height:42px}
+#menu ul a{color:#fff;opacity:.92}
+#menu ul a:hover{opacity:1}
+#menu ul a::after{background:var(--gold)}
+#menu .btn,#menu .btn-sm{background:var(--coral);border-color:var(--coral);color:var(--plum)}
+#menu .btn:hover{background:#f39d80;border-color:#f39d80}
+.menu-btn span{background:#fff}
+
+/* page heroes: same violet as the homepage */
+.page-hero,.about-hero{background:radial-gradient(1200px 600px at 85% 30%,#7a52b3 0%,transparent 60%),var(--violet);color:#fff}
+.page-hero h1,.about-hero h1,.page-hero h2{color:#fff}
+.page-hero h1 em,.about-hero h1 em{color:var(--gold)}
+.page-hero .eyebrow,.about-hero .eyebrow{color:var(--gold)}
+.page-hero .lead,.about-hero .lead,.page-hero p,.about-hero p{color:#eadff7}
+.page-hero a:not(.btn),.about-hero a:not(.btn){color:#fff}
+.page-hero .btn,.about-hero .btn{background:var(--coral);border-color:var(--coral);color:var(--plum)}
+.page-hero .btn:hover,.about-hero .btn:hover{background:#f39d80;border-color:#f39d80}
+.page-hero .btn-ghost,.about-hero .btn-ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+
+/* cards */
+.card,.fee,.appr,.stage,.rule,.side-card,.quote,.email-book,.journey li{background:#fff;border:0;box-shadow:0 1px 2px rgba(42,24,56,.05),0 20px 40px -26px rgba(42,24,56,.35)}
+.card:hover{transform:translateY(-4px)}
+
+/* bands */
+.cta-band{background:var(--plum)}
+.cta-band h2 em{color:var(--gold)}
+.site-footer{background:#1c1026}
+
+@media (max-width:860px){
+  #menu{background:var(--plum);inset:76px 0 auto 0}
+}
