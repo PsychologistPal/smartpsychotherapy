@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@400;500;700&display=swap");
 /* Smart Psychotherapy Clinic — v5
    Type: Plus Jakarta Sans (UI/headings) + Cormorant Garamond italic (accents) + Vazirmatn (Farsi)
    Colour: warm white, deep plum, lavender (logo), sand */
@@ -632,3 +633,6 @@ h1 em,h2 em{font-family:var(--display);font-style:italic;font-weight:400;font-si
   body{padding-bottom:76px}
 }
 .page-hero .kicker,.about-hero .kicker{color:var(--gold);font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+/* header: identical to homepage */
+#menu .btn,#menu .btn-sm{padding:.65em 1.25em;font-size:.88rem;font-weight:600}
+.brand small{letter-spacing:0}
