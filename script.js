@@ -31,7 +31,6 @@
   var yr = document.getElementById('yr'); if (yr) yr.textContent = new Date().getFullYear();
 })();
 
-document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();location.href=f.getAttribute('action');});});
 
 /* flip book */
 (function(){
