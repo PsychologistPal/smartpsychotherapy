@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<html lang="fa">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,12 +9,14 @@
 <link rel="alternate" hreflang="en-CA" href="https://www.smartpsychotherapy.ca/resources/">
 <link rel="alternate" hreflang="fa" href="https://www.smartpsychotherapy.ca/farsi/resources/">
 <meta name="theme-color" content="#24163a">
-<link rel="icon" href="https://www.smartpsychotherapy.ca/favicon.png">
+<link rel="icon" href="../../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styles.css?v=10">
 <style>
-:root{
+ #main,#modal{
   --plum:#2a1838;--plum-2:#4b2d6b;--violet:#5b3a8c;--lav:#f1eaf9;--lilac:#c9b3ea;
   --coral:#ee8a6b;--coral-2:#d96c4c;--gold:#f3c26b;--ink:#231b2b;--muted:#5e5468;
   --line:#e6dfee;--paper:#fffcf8;--white:#fff;--footer:#1c1026;
@@ -24,229 +26,191 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:var(--violet)}
+#main,#modal{font-family:var(--sans);color:var(--ink);line-height:1.6}
+#main{background:#fff}
+#main a,#modal a{color:var(--violet)}
 img{max-width:100%}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-.skip{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.skip:focus{width:auto;height:auto;clip:auto;inset-inline-start:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
-
-/* Header */
-header.site{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--plum)}
-.brand img{width:42px;height:42px;object-fit:contain}
-.brand b{display:block;font-family:var(--display);font-weight:600;font-size:1.06rem;line-height:1.1}
-.brand small{display:block;font-size:.74rem;color:var(--muted)}
-nav.main{display:flex;align-items:center;gap:2px;flex-wrap:nowrap;white-space:nowrap}
-nav.main a{color:var(--plum);text-decoration:none;font-size:.86rem;padding:8px 9px;border-radius:999px}
-nav.main a:hover{background:var(--lav)}
-nav.main a.active{color:var(--coral-2);box-shadow:inset 0 -2px 0 var(--coral)}
-nav.main a.cta{background:var(--coral);font-weight:600;padding:9px 16px;margin-inline-start:6px}
-nav.main a.cta:hover{background:var(--coral-2);color:#fff}
-.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font:inherit;color:var(--plum)}
-@media (max-width:1180px){
-  .menu-btn{display:block}
-  nav.main{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:12px 24px 20px;border-bottom:1px solid var(--line)}
-  nav.main.open{display:flex}
-}
 
 /* Hero */
-.hero{background:radial-gradient(1200px 500px at 85% -10%,#fde4d8 0,transparent 60%),radial-gradient(900px 500px at 0% 0%,var(--lav) 0,transparent 65%),#fff;padding:72px 0 56px}
-.eyebrow{font-size:.85rem;letter-spacing:0;text-transform:uppercase;font-weight:600;color:var(--violet);margin:0 0 14px}
-h1,h2,h3{font-family:var(--display);font-weight:700;color:var(--plum);line-height:1.1;margin:0}
-h1{font-size:clamp(2.2rem,4.6vw,3.5rem);max-width:16ch;line-height:1.35}
-h1 em,h2 em{color:var(--coral-2);font-style:normal}
-.hero p.lead{font-size:1.12rem;color:#4f3f5c;max-width:60ch;margin:20px 0 0}
-.hero .note{margin-top:22px;font-size:.88rem;color:var(--muted)}
-.hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
-.hero-card{background:var(--plum);color:#fff;border-radius:26px;padding:30px;box-shadow:0 30px 60px -30px rgba(42,24,56,.55);position:relative;overflow:hidden}
-.hero-card:after{content:"";position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(238,138,107,.5),transparent 70%)}
-.hero-card h3{color:#fff;font-size:1.5rem;margin-bottom:12px}
-.hero-card ol{margin:0;padding-inline-start:20px;color:#e4d9f0}
-.hero-card li{margin:6px 0}
-.hero-card .stat{display:flex;gap:26px;margin-top:20px;border-top:1px solid rgba(255,255,255,.15);padding-top:18px}
-.hero-card .stat b{display:block;font-family:var(--display);font-size:1.9rem;color:var(--gold);font-weight:400}
-.hero-card .stat span{font-size:.8rem;color:#cdbfe0}
-@media (max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.r-hero{background:radial-gradient(1200px 500px at 85% -10%,#fde4d8 0,transparent 60%),radial-gradient(900px 500px at 0% 0%,var(--lav) 0,transparent 65%),#fff;padding:72px 0 56px}
+.r-eyebrow{font-size:.85rem;letter-spacing:0;text-transform:uppercase;font-weight:600;color:var(--violet);margin:0 0 14px}
+#main h1,#main h2,#main h3,#modal h2{letter-spacing:normal;font-family:var(--display);font-weight:700;color:var(--plum);line-height:1.1;margin:0}
+#main h1{font-size:clamp(2.2rem,4.6vw,3.5rem);max-width:16ch;line-height:1.35}
+#main h1 em,#main h2 em{font-family:var(--display);font-size:1em;color:var(--coral-2);font-style:normal}
+.r-hero p.r-lead{font-size:1.12rem;color:#4f3f5c;max-width:60ch;margin:20px 0 0}
+.r-hero .r-note{margin-top:22px;font-size:.88rem;color:var(--muted)}
+.r-hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.r-hero-card{background:var(--plum);color:#fff;border-radius:26px;padding:30px;box-shadow:0 30px 60px -30px rgba(42,24,56,.55);position:relative;overflow:hidden}
+.r-hero-card:after{content:"";position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(238,138,107,.5),transparent 70%)}
+#main .r-hero-card h3{color:#fff;font-size:1.5rem;margin-bottom:12px}
+.r-hero-card ol{margin:0;padding-inline-start:20px;color:#e4d9f0}
+.r-hero-card li{margin:6px 0}
+.r-hero-card .r-stat{display:flex;gap:26px;margin-top:20px;border-top:1px solid rgba(255,255,255,.15);padding-top:18px}
+.r-hero-card .r-stat b{display:block;font-family:var(--display);font-size:1.9rem;color:var(--gold);font-weight:400}
+.r-hero-card .r-stat span{font-size:.8rem;color:#cdbfe0}
+@media (max-width:860px){.r-hero-grid{grid-template-columns:1fr}}
 
 /* Library controls */
-.library{padding:48px 0 80px;background:var(--paper)}
-.controls{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-bottom:28px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{border:1px solid var(--line);background:#fff;color:var(--plum);font:inherit;font-size:.88rem;font-weight:500;padding:8px 15px;border-radius:999px;cursor:pointer;transition:.15s}
-.chip:hover{border-color:var(--lilac)}
-.chip[aria-pressed=true]{background:var(--plum);color:#fff;border-color:var(--plum)}
-.chip .n{opacity:.6;margin-left:4px;font-size:.78rem}
-.search{position:relative;flex:0 1 300px}
-.search input{width:100%;font:inherit;padding-block:11px;padding-inline:40px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink)}
-.search input:focus{outline:2px solid var(--lilac);border-color:var(--lilac)}
-.search svg{position:absolute;inset-inline-start:14px;top:50%;transform:translateY(-50%);color:var(--muted)}
-.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin:40px 0 18px}
-.section-head:first-of-type{margin-top:0}
-.section-head h2{font-size:clamp(1.7rem,3vw,2.3rem)}
-.section-head p{margin:0;color:var(--muted);max-width:52ch;font-size:.95rem}
+.r-library{padding:48px 0 80px;background:var(--paper)}
+.r-controls{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-bottom:28px}
+.r-chips{display:flex;flex-wrap:wrap;gap:8px}
+.r-chip{border:1px solid var(--line);background:#fff;color:var(--plum);font:inherit;font-size:.88rem;font-weight:500;padding:8px 15px;border-radius:999px;cursor:pointer;transition:.15s}
+.r-chip:hover{border-color:var(--lilac)}
+.r-chip[aria-pressed=true]{background:var(--plum);color:#fff;border-color:var(--plum)}
+.r-chip .r-n{opacity:.6;margin-left:4px;font-size:.78rem}
+.r-search{position:relative;flex:0 1 300px}
+.r-search input{width:100%;font:inherit;padding-block:11px;padding-inline:40px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink)}
+.r-search input:focus{outline:2px solid var(--lilac);border-color:var(--lilac)}
+.r-search svg{position:absolute;inset-inline-start:14px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.r-section-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin:40px 0 18px}
+.r-section-head:first-of-type{margin-top:0}
+.r-section-head h2{font-size:clamp(1.7rem,3vw,2.3rem)}
+.r-section-head p{margin:0;color:var(--muted);max-width:52ch;font-size:.95rem}
 
 /* Cards */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
-.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px 22px 18px;display:flex;flex-direction:column;gap:10px;transition:transform .18s,box-shadow .18s;position:relative}
-.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(42,24,56,.35)}
-.card .tag{align-self:flex-start;font-size:.78rem;font-weight:600;letter-spacing:0;text-transform:uppercase;padding:4px 10px;border-radius:999px;color:var(--cc);background:color-mix(in srgb,var(--cc) 11%,#fff)}
-.card h3{font-size:1.28rem;line-height:1.2}
-.card p{margin:0;color:var(--muted);font-size:.93rem;flex:1}
-.card .meta{display:flex;gap:12px;font-size:.78rem;color:var(--muted)}
-.card .actions{display:flex;gap:8px;margin-top:6px}
-.btn{font:inherit;font-size:.88rem;font-weight:600;border-radius:999px;padding:9px 16px;cursor:pointer;border:1px solid transparent;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
-.btn-coral{background:var(--coral);color:var(--plum)}
-.btn-coral:hover{background:var(--coral-2);color:#fff}
-.btn-ghost{background:transparent;border-color:var(--plum);color:var(--plum)}
-.btn-ghost:hover{background:var(--lav)}
-.btn-plum{background:var(--plum);color:#fff}
-.btn-plum:hover{background:var(--plum-2)}
-.empty{display:none;text-align:center;color:var(--muted);padding:40px}
+.r-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.r-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px 22px 18px;display:flex;flex-direction:column;gap:10px;transition:transform .18s,box-shadow .18s;position:relative}
+.r-card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(42,24,56,.35)}
+.r-card .r-tag{align-self:flex-start;font-size:.78rem;font-weight:600;letter-spacing:0;text-transform:uppercase;padding:4px 10px;border-radius:999px;color:var(--cc);background:color-mix(in srgb,var(--cc) 11%,#fff)}
+.r-card h3{font-size:1.28rem;line-height:1.2}
+.r-card p{margin:0;color:var(--muted);font-size:.93rem;flex:1}
+.r-card .r-meta{display:flex;gap:12px;font-size:.78rem;color:var(--muted)}
+.r-card .r-actions{display:flex;gap:8px;margin-top:6px}
+.r-btn{font:inherit;font-size:.88rem;font-weight:600;border-radius:999px;padding:9px 16px;cursor:pointer;border:1px solid transparent;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.r-btn-coral{background:var(--coral);color:var(--plum)}
+.r-btn-coral:hover{background:var(--coral-2);color:#fff}
+.r-btn-ghost{background:transparent;border-color:var(--plum);color:var(--plum)}
+.r-btn-ghost:hover{background:var(--lav)}
+.r-btn-plum{background:var(--plum);color:#fff}
+.r-btn-plum:hover{background:var(--plum-2)}
+.r-empty{display:none;text-align:center;color:var(--muted);padding:40px}
 
 /* CTA + footer */
-.cta-band{background:var(--lav);padding:64px 0;text-align:center}
-.cta-band h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
-.cta-band p{color:#4f3f5c;max-width:56ch;margin:14px auto 24px}
-.disclaimer{max-width:820px;margin:28px auto 0;font-size:.85rem;color:var(--muted)}
-footer.site{background:var(--footer);color:#bfb0cf;font-size:.9rem;padding:56px 0 28px}
-footer.site .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px}
-footer.site h4{color:#fff;font-family:var(--display);font-weight:400;font-size:1.1rem;margin:0 0 12px}
-footer.site a{color:#bfb0cf;text-decoration:none;display:block;margin:5px 0}
-footer.site a:hover{color:#fff}
-footer.site p{margin:0 0 10px}
-footer.site .inline a{display:inline;color:var(--gold)}
-footer.site .copy{border-top:1px solid rgba(255,255,255,.1);margin-top:36px;padding-top:20px;font-size:.8rem}
-@media (max-width:760px){footer.site .cols{grid-template-columns:1fr 1fr}}
-
+.r-cta-band{background:var(--lav);padding:64px 0;text-align:center}
+.r-cta-band h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
+.r-cta-band p{color:#4f3f5c;max-width:56ch;margin:14px auto 24px}
+.r-disclaimer{max-width:820px;margin:28px auto 0;font-size:.85rem;color:var(--muted)}
 /* Modal + worksheet */
-.modal{position:fixed;inset:0;z-index:100;background:rgba(28,16,38,.55);display:none;overflow-y:auto;padding:30px 16px}
-.modal.open{display:block}
-.toolbar{max-width:860px;margin:0 auto 12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.toolbar .left,.toolbar .right{display:flex;gap:8px;flex-wrap:wrap}
-.toolbar .btn-ghost{background:#fff;border-color:#fff}
-.saved{color:#fff;font-size:.8rem;align-self:center;opacity:.8}
-.sheet{max-width:860px;margin:0 auto;background:var(--paper);border-radius:20px;padding:44px 52px 36px;box-shadow:0 40px 80px -30px rgba(0,0,0,.5)}
-.sheet-top{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--plum);padding-bottom:14px;margin-bottom:26px;gap:12px}
-.sheet-top .brand img{width:34px;height:34px}
-.sheet-top .brand b{font-size:.95rem}
-.sheet-top .namedate{display:flex;gap:14px;font-size:.82rem;color:var(--muted)}
-.sheet-top .namedate label{display:flex;align-items:flex-end;gap:6px}
-.sheet-top .namedate input{border:0;border-bottom:1px solid var(--lilac);background:transparent;font:inherit;width:130px;padding:2px 0;color:var(--ink)}
-.sheet .tag{display:inline-block;font-size:.8rem;font-weight:600;letter-spacing:0;text-transform:uppercase;color:var(--cc);margin-bottom:8px}
-.sheet h2.title{font-size:2.1rem;line-height:1.35;margin-bottom:8px}
-.sheet .sub{color:#4f3f5c;font-size:1.02rem;margin:0 0 24px;max-width:62ch}
-.sheet h4{font-family:var(--display);font-weight:700;color:var(--plum);font-size:1.15rem;margin:28px 0 10px}
-.sheet p{margin:0 0 12px}
-.sheet ul{margin:0 0 14px;padding-inline-start:20px}
-.sheet li{margin:4px 0}
-.fl{display:block;font-weight:600;font-size:.92rem;color:var(--plum);margin:16px 0 6px}
-.fl small{display:block;font-weight:400;color:var(--muted);font-size:.84rem}
-textarea,.cell{width:100%;font:inherit;font-size:.95rem;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff;resize:vertical;line-height:1.7;
+.r-modal{position:fixed;inset:0;z-index:100;background:rgba(28,16,38,.55);display:none;overflow-y:auto;padding:30px 16px}
+.r-modal.open{display:block}
+.r-toolbar{max-width:860px;margin:0 auto 12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.r-toolbar .r-left,.r-toolbar .r-right{display:flex;gap:8px;flex-wrap:wrap}
+.r-toolbar .r-btn-ghost{background:#fff;border-color:#fff}
+.r-saved{color:#fff;font-size:.8rem;align-self:center;opacity:.8}
+.r-sheet{max-width:860px;margin:0 auto;background:var(--paper);border-radius:20px;padding:44px 52px 36px;box-shadow:0 40px 80px -30px rgba(0,0,0,.5)}
+.r-sheet-top{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--plum);padding-bottom:14px;margin-bottom:26px;gap:12px}
+.r-sbrand{display:flex;align-items:center;gap:10px;color:var(--plum)}
+.r-sbrand b{display:block;font-family:var(--display);font-weight:600;line-height:1.1}
+.r-sbrand small{display:block;font-size:.74rem;color:var(--muted)}
+.r-sheet-top .r-sbrand img{width:34px;height:34px}
+.r-sheet-top .r-sbrand b{font-size:.95rem}
+.r-sheet-top .r-namedate{display:flex;gap:14px;font-size:.82rem;color:var(--muted)}
+.r-sheet-top .r-namedate label{display:flex;align-items:flex-end;gap:6px}
+.r-sheet-top .r-namedate input{border:0;border-bottom:1px solid var(--lilac);background:transparent;font:inherit;width:130px;padding:2px 0;color:var(--ink)}
+.r-sheet .r-tag{display:inline-block;font-size:.8rem;font-weight:600;letter-spacing:0;text-transform:uppercase;color:var(--cc);margin-bottom:8px}
+.r-sheet h2.r-title{font-size:2.1rem;line-height:1.35;margin-bottom:8px}
+.r-sheet .r-sub{color:#4f3f5c;font-size:1.02rem;margin:0 0 24px;max-width:62ch}
+.r-sheet h4{font-family:var(--display);font-weight:700;color:var(--plum);font-size:1.15rem;margin:28px 0 10px}
+.r-sheet p{margin:0 0 12px}
+.r-sheet ul{margin:0 0 14px;padding-inline-start:20px}
+.r-sheet li{margin:4px 0}
+.r-fl{display:block;font-weight:600;font-size:.92rem;color:var(--plum);margin:16px 0 6px}
+.r-fl small{display:block;font-weight:400;color:var(--muted);font-size:.84rem}
+textarea,.r-cell{width:100%;font:inherit;font-size:.95rem;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff;resize:vertical;line-height:1.7;
   background-image:repeating-linear-gradient(to bottom,transparent 0,transparent calc(1.7em - 1px),#efe8f6 calc(1.7em - 1px),#efe8f6 1.7em);background-attachment:local;background-position:0 10px}
-textarea:focus,.cell:focus{outline:2px solid var(--lilac);border-color:var(--lilac)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.two .colhead{font-size:.82rem;letter-spacing:0;text-transform:uppercase;font-weight:600;color:var(--violet)}
-table.wt{width:100%;border-collapse:separate;border-spacing:6px;margin:6px -6px 10px;direction:rtl;table-layout:fixed}
-table.wt th{font-size:.8rem;text-align:start;color:var(--plum);font-weight:600;padding:4px;vertical-align:bottom}
-table.wt th small{display:block;font-weight:400;color:var(--muted)}
-table.wt td{padding:0}
-table.wt .cell{min-height:70px;height:70px;border-radius:8px;padding:6px 8px;font-size:.86rem}
-.scale{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;margin:8px 0 14px}
-.scale .row{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:10px 14px;border-top:1px solid var(--line)}
-.scale .row:first-child{border-top:0;background:var(--lav);font-size:.75rem;color:var(--muted)}
-.scale .row:first-child .dots span{width:30px;text-align:center}
-.scale .dots{display:flex;gap:4px}
-.scale .q{font-size:.93rem}
-.dot{position:relative}
-.dot input{position:absolute;opacity:0}
-.dot span{display:inline-flex;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--lilac);align-items:center;justify-content:center;font-size:.8rem;color:var(--muted);cursor:pointer}
-.dot input:checked+span{background:var(--plum);color:#fff;border-color:var(--plum)}
-.dot input:focus-visible+span{outline:2px solid var(--coral)}
-.checks{list-style:none;padding:0!important;columns:2;column-gap:24px}
-.checks li{break-inside:avoid;display:flex;gap:10px;align-items:flex-start;margin:6px 0}
-.checks input{width:18px;height:18px;accent-color:var(--plum);margin-top:3px;flex:none}
-.checks.one{columns:1}
-.steps{counter-reset:s;list-style:none;padding:0!important}
-.steps li{counter-increment:s;position:relative;padding-block:12px;padding-inline:56px 14px;background:#fff;border:1px solid var(--line);border-radius:14px;margin:8px 0}
-.steps li:before{content:counter(s,persian);position:absolute;inset-inline-start:14px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--cc);color:#fff;font-weight:600;display:flex;align-items:center;justify-content:center;font-size:.85rem}
-.steps b{color:var(--plum)}
-.acro{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:8px 0 14px}
-.acro div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-.acro b{display:block;font-family:"Fraunces",var(--display);font-size:1.5rem;color:var(--cc);font-weight:400;line-height:1}
-.acro strong{display:block;color:var(--plum);margin:4px 0 2px}
-.acro span{font-size:.86rem;color:var(--muted)}
-.tip{background:var(--lav);border-inline-start:4px solid var(--cc);border-start-start-radius:0;border-end-start-radius:0;border-radius:14px;padding:14px 18px;margin:18px 0;font-size:.93rem;color:#3d2f4a}
-.words{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 14px}
-.words span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:.84rem}
-.words-title{font-weight:600;font-size:.85rem;color:var(--cc);margin-top:10px}
-.sheet-foot{border-top:1px solid var(--line);margin-top:34px;padding-top:14px;font-size:.76rem;color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+textarea:focus,.r-cell:focus{outline:2px solid var(--lilac);border-color:var(--lilac)}
+.r-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.r-two .r-colhead{font-size:.82rem;letter-spacing:0;text-transform:uppercase;font-weight:600;color:var(--violet)}
+table.r-wt{width:100%;border-collapse:separate;border-spacing:6px;margin:6px -6px 10px;direction:rtl;table-layout:fixed}
+table.r-wt th{font-size:.8rem;text-align:start;color:var(--plum);font-weight:600;padding:4px;vertical-align:bottom}
+table.r-wt th small{display:block;font-weight:400;color:var(--muted)}
+table.r-wt td{padding:0}
+table.r-wt .r-cell{min-height:70px;height:70px;border-radius:8px;padding:6px 8px;font-size:.86rem}
+.r-scale{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;margin:8px 0 14px}
+.r-scale .r-row{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:10px 14px;border-top:1px solid var(--line)}
+.r-scale .r-row:first-child{border-top:0;background:var(--lav);font-size:.75rem;color:var(--muted)}
+.r-scale .r-row:first-child .r-dots span{width:30px;text-align:center}
+.r-scale .r-dots{display:flex;gap:4px}
+.r-scale .r-q{font-size:.93rem}
+.r-dot{position:relative}
+.r-dot input{position:absolute;opacity:0}
+.r-dot span{display:inline-flex;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--lilac);align-items:center;justify-content:center;font-size:.8rem;color:var(--muted);cursor:pointer}
+.r-dot input:checked+span{background:var(--plum);color:#fff;border-color:var(--plum)}
+.r-dot input:focus-visible+span{outline:2px solid var(--coral)}
+.r-checks{list-style:none;padding:0!important;columns:2;column-gap:24px}
+.r-checks li{break-inside:avoid;display:flex;gap:10px;align-items:flex-start;margin:6px 0}
+.r-checks input{width:18px;height:18px;accent-color:var(--plum);margin-top:3px;flex:none}
+.r-checks.r-one{columns:1}
+.r-steps{counter-reset:s;list-style:none;padding:0!important}
+.r-steps li{counter-increment:s;position:relative;padding-block:12px;padding-inline:56px 14px;background:#fff;border:1px solid var(--line);border-radius:14px;margin:8px 0}
+.r-steps li:before{content:counter(s,persian);position:absolute;inset-inline-start:14px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--cc);color:#fff;font-weight:600;display:flex;align-items:center;justify-content:center;font-size:.85rem}
+.r-steps b{color:var(--plum)}
+.r-acro{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:8px 0 14px}
+.r-acro div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.r-acro b{display:block;font-family:"Fraunces",var(--display);font-size:1.5rem;color:var(--cc);font-weight:400;line-height:1}
+.r-acro strong{display:block;color:var(--plum);margin:4px 0 2px}
+.r-acro span{font-size:.86rem;color:var(--muted)}
+.r-tip{background:var(--lav);border-inline-start:4px solid var(--cc);border-start-start-radius:0;border-end-start-radius:0;border-radius:14px;padding:14px 18px;margin:18px 0;font-size:.93rem;color:#3d2f4a}
+.r-words{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 14px}
+.r-words span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:.84rem}
+.r-words-title{font-weight:600;font-size:.85rem;color:var(--cc);margin-top:10px}
+.r-sheet-foot{border-top:1px solid var(--line);margin-top:34px;padding-top:14px;font-size:.76rem;color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media (max-width:640px){
-  .sheet{padding:28px 20px}
-  .two{grid-template-columns:1fr}
-  .checks{columns:1}
-  .scale .row{grid-template-columns:1fr}
-  .sheet-top{flex-direction:column;align-items:flex-start}
-  table.wt{display:block;overflow-x:auto}
-  table.wt{min-width:620px}
+  .r-sheet{padding:28px 20px}
+  .r-two{grid-template-columns:1fr}
+  .r-checks{columns:1}
+  .r-scale .r-row{grid-template-columns:1fr}
+  .r-sheet-top{flex-direction:column;align-items:flex-start}
+  table.r-wt{display:block;overflow-x:auto}
+  table.r-wt{min-width:620px}
 }
 
 @media print{
   @page{margin:14mm 13mm}
   body{background:#fff}
-  body.printing > *:not(.modal){display:none!important}
-  .modal{position:static;display:block;background:none;padding:0;overflow:visible}
-  .toolbar{display:none}
-  .sheet{box-shadow:none;border-radius:0;padding:0;max-width:none;background:#fff}
-  textarea,.cell{resize:none;overflow:hidden;background-color:#fff}
-  .steps li,.acro div,.scale .row,.tip,table.wt tr{break-inside:avoid}
+  body.printing > *:not(.r-modal){display:none!important}
+  .r-modal{position:static;display:block;background:none;padding:0;overflow:visible}
+  .r-toolbar{display:none}
+  .r-sheet{box-shadow:none;border-radius:0;padding:0;max-width:none;background:#fff}
+  textarea,.r-cell{resize:none;overflow:hidden;background-color:#fff}
+  .r-steps li,.r-acro div,.r-scale .r-row,.r-tip,table.r-wt tr{break-inside:avoid}
   h4{break-after:avoid}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 </style>
 </head>
 <body>
-<a class="skip" href="#library">رفتن به منابع</a>
+<a class="skip" href="#main">Skip to content</a>
 
-<header class="site">
-  <div class="wrap">
-    <a class="brand" href="https://www.smartpsychotherapy.ca/farsi/index.html">
-      <img src="https://www.smartpsychotherapy.ca/logo.png" alt="Smart Psychotherapy Clinic logo">
-      <span><b>کلینیک روان‌درمانی اسمارت</b><small>آنلاین در سراسر انتاریو</small></span>
-    </a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="mainnav">منو</button>
-    <nav class="main" id="mainnav" aria-label="منوی اصلی">
-      <a href="https://www.smartpsychotherapy.ca/farsi/index.html">خانه</a>
-      <a href="https://www.smartpsychotherapy.ca/services/index.html">خدمات</a>
-      <a href="https://www.smartpsychotherapy.ca/services/clinical-supervision/index.html">سوپرویژن</a>
-      <a href="https://www.smartpsychotherapy.ca/quiz/index.html">آزمون زوج‌ها</a>
-      <a class="active" href="#" aria-current="page">منابع رایگان</a>
-      <a href="https://www.smartpsychotherapy.ca/blog/index.html">وبلاگ</a>
-      <a href="https://www.smartpsychotherapy.ca/about-us/index.html">درباره‌ی ما</a>
-      <a href="https://www.smartpsychotherapy.ca/resources/index.html" lang="en">English</a>
-      <a href="https://www.smartpsychotherapy.ca/contact/index.html">تماس</a>
-      <a class="cta" href="https://www.smartpsychotherapy.ca/contact/index.html#book">مشاوره‌ی رایگان</a>
-    </nav>
-  </div>
+<header class="site-header">
+ <div class="wrap nav">
+  <a class="brand" href="../../index.html" aria-label="Smart Psychotherapy Clinic home">
+   <img src="../../logo.png" alt="Smart Psychotherapy Clinic logo" width="44" height="44">
+   <span>Smart Psychotherapy<small>Clinic · Online in Ontario</small></span>
+  </a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+  <nav id="menu" aria-label="Main"><ul><li><a href="../../index.html">Home</a></li><li><a href="../../services/index.html">Services</a></li><li><a href="../../services/clinical-supervision/index.html">Supervision</a></li><li><a href="../../quiz/index.html">Couples Quiz</a></li><li><a href="../../blog/index.html">Blog</a></li><li><a href="../../team/index.html">Our Team</a></li><li><a href="../../about-us/index.html">About</a></li><li><a href="../../farsi/index.html" lang=fa>فارسی</a></li><li><a href="../../contact/index.html">Contact</a></li></ul>
+   <a class="btn btn-sm" href="../../contact/index.html#book">Book free consult</a></nav>
+ </div>
 </header>
 
-<main id="main">
-  <section class="hero">
-    <div class="wrap hero-grid">
+<main id="main" dir="rtl">
+  <section class="r-hero">
+    <div class="wrap r-hero-grid">
       <div>
-        <p class="eyebrow">منابع رایگان · برگه‌های تمرین</p>
+        <p class="r-eyebrow">منابع رایگان · برگه‌های تمرین</p>
         <h1>ابزارهایی برای بردن به <em>خانه</em>، بین جلسه‌ها.</h1>
-        <p class="lead">برگه‌های تمرینِ قابل چاپ و قابل پر کردن به زبان فارسی، برای زوج‌ها، برای دوره‌ی آشنایی و برای دنیای عاطفی خودتان؛ برگرفته از EFT، CBT، DBT و IFS. همین‌جا پرشان کنید، یا چاپ کنید و با هم سر میز آشپزخانه انجامشان دهید.</p>
-        <p class="note">✦ رایگان، بدون ثبت‌نام · چیزی که می‌نویسید فقط روی دستگاه خودتان می‌ماند</p>
+        <p class="r-lead">برگه‌های تمرینِ قابل چاپ و قابل پر کردن به زبان فارسی، برای زوج‌ها، برای دوره‌ی آشنایی و برای دنیای عاطفی خودتان؛ برگرفته از EFT، CBT، DBT و IFS. همین‌جا پرشان کنید، یا چاپ کنید و با هم سر میز آشپزخانه انجامشان دهید.</p>
+        <p class="r-note">✦ رایگان، بدون ثبت‌نام · چیزی که می‌نویسید فقط روی دستگاه خودتان می‌ماند</p>
       </div>
-      <aside class="hero-card" aria-label="راهنمای استفاده">
+      <aside class="r-hero-card" aria-label="راهنمای استفاده">
         <h3>چطور استفاده کنید</h3>
         <ol>
           <li>یک برگه انتخاب کنید، نه پنج تا. آرام پیش رفتن خوب است.</li>
           <li>روی <b>باز کردن و پر کردن</b> بزنید تا پاسخ‌هایتان را بنویسید، یا <b>چاپ</b> برای نسخه‌ی کاغذی.</li>
           <li>با <b>چاپ / ذخیره به PDF</b> نگهش دارید یا به جلسه‌تان بیاورید.</li>
         </ol>
-        <div class="stat">
+        <div class="r-stat">
           <div><b id="countAll">0</b><span>برگه</span></div>
           <div><b>۷</b><span>موضوع</span></div>
           <div><b>۰ دلار</b><span>همیشه رایگان</span></div>
@@ -255,81 +219,58 @@ table.wt .cell{min-height:70px;height:70px;border-radius:8px;padding:6px 8px;fon
     </div>
   </section>
 
-  <section class="library" id="library">
+  <section class="r-library" id="library">
     <div class="wrap">
-      <div class="controls">
-        <div class="chips" role="group" aria-label="فیلتر بر اساس موضوع" id="chips"></div>
-        <label class="search">
+      <div class="r-controls">
+        <div class="r-chips" role="group" aria-label="فیلتر بر اساس موضوع" id="chips"></div>
+        <label class="r-search">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <input type="search" id="q" placeholder="جست‌وجوی برگه‌ها…" aria-label="جست‌وجوی برگه‌ها">
         </label>
       </div>
       <div id="sections"></div>
-      <p class="empty" id="empty">برگه‌ای با این جست‌وجو پیدا نشد. کلمه‌ی دیگری مثل «اعتماد» یا «اضطراب» را امتحان کنید.</p>
+      <p class="r-empty" id="empty">برگه‌ای با این جست‌وجو پیدا نشد. کلمه‌ی دیگری مثل «اعتماد» یا «اضطراب» را امتحان کنید.</p>
     </div>
   </section>
 
-  <section class="cta-band">
+  <section class="r-cta-band">
     <div class="wrap">
-      <p class="eyebrow">برگه‌ها کمک می‌کنند. آدم‌ها بیشتر.</p>
+      <p class="r-eyebrow">برگه‌ها کمک می‌کنند. آدم‌ها بیشتر.</p>
       <h2>در همان دعوای همیشگی گیر کرده‌اید؟ <em>بیایید با هم آرامش کنیم.</em></h2>
       <p>این برگه‌ها در کنار درمان بهترین نتیجه را می‌دهند. اگر شما و همسرتان مدام به همان نقطه‌ی دردناک می‌رسید، یک تماس رایگان و بی‌تعهد ۱۵ دقیقه‌ای رزرو کنید. جلسه‌ها به زبان فارسی هم برگزار می‌شوند.</p>
-      <a class="btn btn-coral" href="https://www.smartpsychotherapy.ca/contact/index.html#book">رزرو تماس رایگان ۱۵ دقیقه‌ای</a>
-      <a class="btn btn-ghost" href="https://www.smartpsychotherapy.ca/quiz/index.html" style="margin-inline-start:8px">آزمون زوج‌ها</a>
-      <p class="disclaimer">این منابع برای آموزش و خودشناسی هستند و جایگزین درمان، تشخیص یا مراقبت اورژانسی نیستند. اگر در رابطه‌تان خشونت، اجبار یا ترس وجود دارد، تمرین‌های زوجی ممکن است امن نباشند؛ لطفاً اول به‌تنهایی با یک متخصص تماس بگیرید. در بحران هستید؟ با <a href="tel:988">۹-۸-۸</a> تماس بگیرید یا پیامک بزنید، یا با ۹۱۱ تماس بگیرید.</p>
+      <a class="r-btn r-btn-coral" href="../../contact/index.html#book">رزرو تماس رایگان ۱۵ دقیقه‌ای</a>
+      <a class="r-btn r-btn-ghost" href="../../quiz/index.html" style="margin-inline-start:8px">آزمون زوج‌ها</a>
+      <p class="r-disclaimer">این منابع برای آموزش و خودشناسی هستند و جایگزین درمان، تشخیص یا مراقبت اورژانسی نیستند. اگر در رابطه‌تان خشونت، اجبار یا ترس وجود دارد، تمرین‌های زوجی ممکن است امن نباشند؛ لطفاً اول به‌تنهایی با یک متخصص تماس بگیرید. در بحران هستید؟ با <a href="tel:988">۹-۸-۸</a> تماس بگیرید یا پیامک بزنید، یا با ۹۱۱ تماس بگیرید.</p>
     </div>
   </section>
 </main>
 
-<footer class="site">
-  <div class="wrap">
-    <div class="cols">
-      <div>
-        <h4>کلینیک روان‌درمانی اسمارت</h4>
-        <p>زوج‌درمانی هیجان‌مدار (EFT) آنلاین و سوپرویژن بالینی برای روان‌درمانگران در سراسر انتاریو، به زبان فارسی و انگلیسی.</p>
-        <p>امن · آگاهانه · مبتنی بر دلبستگی · پژوهش‌محور · متناسب با شما</p>
-        <p class="inline"><a href="mailto:smartpsychotherapyclinic@gmail.com">smartpsychotherapyclinic@gmail.com</a></p>
-        <p class="inline">در بحران هستید؟ با <a href="tel:988">۹-۸-۸</a> (خط بحران خودکشی) تماس بگیرید یا پیامک بزنید، یا با ۹۱۱ تماس بگیرید.</p>
-      </div>
-      <div>
-        <h4>خدمات</h4>
-        <a href="https://www.smartpsychotherapy.ca/services/couples-therapy/index.html">زوج‌درمانی (EFT)</a>
-        <a href="https://www.smartpsychotherapy.ca/services/clinical-supervision/index.html">سوپرویژن بالینی (CRPO)</a>
-        <a href="https://www.smartpsychotherapy.ca/services/individual-therapy/index.html">درمان فردی (لیست انتظار)</a>
-        <a href="https://www.smartpsychotherapy.ca/blog/index.html">وبلاگ</a>
-        <a href="#library">منابع رایگان</a>
-      </div>
-      <div>
-        <h4>کلینیک</h4>
-        <a href="https://www.smartpsychotherapy.ca/team/index.html">تیم ما</a>
-        <a href="https://www.smartpsychotherapy.ca/about-us/index.html">درباره‌ی کلینیک</a>
-        <a href="https://www.smartpsychotherapy.ca/services/index.html#fees">هزینه و بیمه</a>
-        <a href="https://www.smartpsychotherapy.ca/resources/index.html" lang="en">Free Resources (English)</a>
-        <a href="https://www.smartpsychotherapy.ca/contact/index.html">تماس</a>
-      </div>
-      <div>
-        <h4>ما را دنبال کنید</h4>
-        <a href="https://www.facebook.com/profile.php?id=61597311837184">Facebook</a>
-        <a href="https://www.instagram.com/smartpsychotherapy.ca/">Instagram</a>
-        <a href="https://www.youtube.com/@shahrzadkhosravie">YouTube</a>
-      </div>
-    </div>
-    <p class="copy">© ۲۰۲۶ کلینیک روان‌درمانی اسمارت. همه‌ی حقوق محفوظ است. چاپ و اشتراک برگه‌ها برای استفاده‌ی شخصی و غیرتجاری آزاد است.</p>
-  </div>
+<footer class="site-footer">
+ <div class="wrap foot-grid">
+  <div><p class="foot-brand"><img src="../../logo.png" alt="" width="34" height="34"> Smart Psychotherapy Clinic</p>
+   <p>Online Emotionally Focused couples therapy and clinical supervision for psychotherapists across Ontario, in English and Farsi.</p>
+   <p class="foot-smart">Safe · Mindful · Attachment-informed · Research-based · Tailored</p>
+   <p><a href="mailto:smartpsychotherapyclinic@gmail.com">smartpsychotherapyclinic@gmail.com</a></p>
+   <p class="muted">In crisis? Call or text <a href="tel:988">9-8-8</a> (Suicide Crisis Helpline) or call 911.</p></div>
+  <div><h3>Services</h3><ul><li><a href="../../services/couples-therapy/index.html">Couples Therapy (EFT)</a></li><li><a href="../../couples-therapy-toronto/index.html">Couples Therapy Toronto</a></li><li><a href="../../couples-therapy-mississauga/index.html">Couples Therapy Mississauga</a></li><li><a href="../../couples-therapy-richmond-hill/index.html">Couples Therapy Richmond Hill</a></li><li><a href="../../couples-therapy-ottawa/index.html">Couples Therapy Ottawa</a></li><li><a href="../../services/clinical-supervision/index.html">Clinical Supervision (CRPO)</a></li><li><a href="../../services/individual-therapy/index.html">Individual Therapy (waitlist)</a></li><li><a href="../../services/index.html#fees">Fees &amp; payment</a></li></ul></div>
+  <div><h3>Clinic</h3><ul><li><a href="../../team/index.html">Our team</a></li><li><a href="../../about-us/index.html">About the clinic</a></li><li><a href="../../services/index.html#fees">Fees &amp; insurance</a></li><li><a href="../../services/index.html#faq">FAQ</a></li><li><a href="../../farsi/resources/index.html" lang="fa">منابع رایگان</a></li><li><a href="../../farsi/index.html" lang="fa">مشاوره به زبان فارسی</a></li><li><a href="../../contact/index.html">Contact</a></li></ul></div>
+  <div><h3>Follow</h3><ul><li><a href="https://www.facebook.com/profile.php?id=61597311837184" rel="noopener" target="_blank">Facebook</a></li><li><a href="https://www.instagram.com/smartpsychotherapy.ca/" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://www.youtube.com/@shahrzadkhosravie" rel="noopener" target="_blank">YouTube</a></li><li><a href="https://www.youtube.com/@shahrzadkhosravii" rel="noopener" target="_blank" lang="fa">ویدیوهای فارسی (یوتیوب)</a></li></ul></div>
+ </div>
+ <div class="wrap foot-base"><p>© <span id="yr">2026</span> Smart Psychotherapy Clinic. All rights reserved. Handouts may be printed and shared for personal, non-commercial use.</p></div>
 </footer>
 
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
-  <div class="toolbar">
-    <div class="left">
-      <button class="btn btn-ghost" id="closeBtn">→ بازگشت به منابع</button>
+<div class="r-modal" id="modal" dir="rtl" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <div class="r-toolbar">
+    <div class="r-left">
+      <button class="r-btn r-btn-ghost" id="closeBtn">→ بازگشت به منابع</button>
     </div>
-    <div class="right">
-      <span class="saved" id="saved"></span>
-      <button class="btn btn-ghost" id="clearBtn">پاک کردن پاسخ‌ها</button>
-      <button class="btn btn-coral" id="printBtn">چاپ / ذخیره به PDF</button>
+    <div class="r-right">
+      <span class="r-saved" id="saved"></span>
+      <button class="r-btn r-btn-ghost" id="clearBtn">پاک کردن پاسخ‌ها</button>
+      <button class="r-btn r-btn-coral" id="printBtn">چاپ / ذخیره به PDF</button>
     </div>
   </div>
-  <article class="sheet" id="sheet"></article>
+  <article class="r-sheet" id="sheet"></article>
 </div>
 
 <script>
@@ -811,7 +752,7 @@ function renderChips(){
   $("#chips").innerHTML = order.map(k => {
     const n = k==="all" ? H.length : H.filter(h=>h.cat===k).length;
     const name = k==="all" ? "همه" : CATS[k].name;
-    return `<button class="chip" data-cat="${k}" aria-pressed="${k===activeCat}">${name}<span class="n">${fa(n)}</span></button>`;
+    return `<button class="r-chip" data-cat="${k}" aria-pressed="${k===activeCat}">${name}<span class="r-n">${fa(n)}</span></button>`;
   }).join("");
 }
 function renderLibrary(){
@@ -822,15 +763,15 @@ function renderLibrary(){
     const items = H.filter(h => h.cat===k && (!q || (h.title+" "+h.desc+" "+c.name+" "+h.who).toLowerCase().includes(q)));
     if (!items.length) continue;
     total += items.length;
-    html += `<div class="section-head"><h2>${c.name}</h2><p>${c.blurb}</p></div><div class="grid">` +
-      items.map(h => `<article class="card" style="--cc:${c.color}">
-        <span class="tag">${c.name}</span>
+    html += `<div class="r-section-head"><h2>${c.name}</h2><p>${c.blurb}</p></div><div class="r-grid">` +
+      items.map(h => `<article class="r-card" style="--cc:${c.color}">
+        <span class="r-tag">${c.name}</span>
         <h3>${esc(h.title)}</h3>
         <p>${esc(h.desc)}</p>
-        <div class="meta"><span>⏱ ${esc(h.time)}</span><span>· ${esc(h.who)}</span></div>
-        <div class="actions">
-          <button class="btn btn-plum" data-open="${h.id}">باز کردن و پر کردن</button>
-          <button class="btn btn-ghost" data-print="${h.id}">چاپ</button>
+        <div class="r-meta"><span>⏱ ${esc(h.time)}</span><span>· ${esc(h.who)}</span></div>
+        <div class="r-actions">
+          <button class="r-btn r-btn-plum" data-open="${h.id}">باز کردن و پر کردن</button>
+          <button class="r-btn r-btn-ghost" data-print="${h.id}">چاپ</button>
         </div></article>`).join("") + `</div>`;
   }
   $("#sections").innerHTML = html;
@@ -846,23 +787,23 @@ function renderBlock(b){
   switch(b.t){
     case "p": return `<p>${b.x}</p>`;
     case "h": return `<h4>${b.x}</h4>`;
-    case "tip": return `<div class="tip">${b.x}</div>`;
+    case "tip": return `<div class="r-tip">${b.x}</div>`;
     case "list": return `<ul>${b.items.map(i=>`<li>${i}</li>`).join("")}</ul>`;
-    case "steps": return `<ol class="steps">${b.items.map(([t,x])=>`<li><b>${t}</b> ${x}</li>`).join("")}</ol>`;
-    case "acro": return `<div class="acro">${b.items.map(([l,n,d])=>`<div><b>${l}</b><strong>${n}</strong><span>${d}</span></div>`).join("")}</div>`;
-    case "field": return `<label class="fl">${b.l}${b.s?`<small>${b.s}</small>`:""}</label>${ta(b.r,b.l)}`;
-    case "two": return `<div class="two"><div class="colhead">${b.cols[0]}</div><div class="colhead">${b.cols[1]}</div></div>` +
-      b.items.map(i => `<label class="fl">${i.l}${i.s?`<small>${i.s}</small>`:""}</label><div class="two">${ta(2,b.cols[0]+": "+i.l)}${ta(2,b.cols[1]+": "+i.l)}</div>`).join("");
+    case "steps": return `<ol class="r-steps">${b.items.map(([t,x])=>`<li><b>${t}</b> ${x}</li>`).join("")}</ol>`;
+    case "acro": return `<div class="r-acro">${b.items.map(([l,n,d])=>`<div><b>${l}</b><strong>${n}</strong><span>${d}</span></div>`).join("")}</div>`;
+    case "field": return `<label class="r-fl">${b.l}${b.s?`<small>${b.s}</small>`:""}</label>${ta(b.r,b.l)}`;
+    case "two": return `<div class="r-two"><div class="r-colhead">${b.cols[0]}</div><div class="r-colhead">${b.cols[1]}</div></div>` +
+      b.items.map(i => `<label class="r-fl">${i.l}${i.s?`<small>${i.s}</small>`:""}</label><div class="r-two">${ta(2,b.cols[0]+": "+i.l)}${ta(2,b.cols[1]+": "+i.l)}</div>`).join("");
     case "table": {
-      const rows = (b.rows||[]).map(r => `<tr>${r.map((c,ci)=> c ? `<td><div class="cell" style="background:#faf6fd;height:auto;min-height:60px">${c}</div></td>` : `<td><textarea class="cell" data-k="${fid()}" aria-label="${esc(b.cols[ci].replace(/<[^>]+>/g,''))}"></textarea></td>`).join("")}</tr>`).join("");
+      const rows = (b.rows||[]).map(r => `<tr>${r.map((c,ci)=> c ? `<td><div class="r-cell" style="background:#faf6fd;height:auto;min-height:60px">${c}</div></td>` : `<td><textarea class="r-cell" data-k="${fid()}" aria-label="${esc(b.cols[ci].replace(/<[^>]+>/g,''))}"></textarea></td>`).join("")}</tr>`).join("");
       let blanks = "";
-      for (let i=0;i<(b.blank||0);i++) blanks += `<tr>${b.cols.map(c=>`<td><textarea class="cell" data-k="${fid()}" aria-label="${esc(c.replace(/<[^>]+>/g,''))}"></textarea></td>`).join("")}</tr>`;
-      return `<table class="wt"><thead><tr>${b.cols.map(c=>`<th>${c}</th>`).join("")}</tr></thead><tbody>${rows}${blanks}</tbody></table>`;
+      for (let i=0;i<(b.blank||0);i++) blanks += `<tr>${b.cols.map(c=>`<td><textarea class="r-cell" data-k="${fid()}" aria-label="${esc(c.replace(/<[^>]+>/g,''))}"></textarea></td>`).join("")}</tr>`;
+      return `<table class="r-wt"><thead><tr>${b.cols.map(c=>`<th>${c}</th>`).join("")}</tr></thead><tbody>${rows}${blanks}</tbody></table>`;
     }
-    case "scale": return `<div class="scale"><div class="row"><span>${b.lo} → ${b.hi}</span><span class="dots">${[1,2,3,4,5].map(n=>`<span>${n}</span>`).join("")}</span></div>` +
-      b.items.map(q => { const k = fid(); return `<div class="row"><span class="q">${q}</span><span class="dots" role="radiogroup" aria-label="${esc(q.replace(/<[^>]+>/g,''))}">${[1,2,3,4,5].map(n=>`<label class="dot"><input type="radio" name="${k}" value="${n}" data-k="${k}"><span>${n}</span></label>`).join("")}</span></div>`; }).join("") + `</div>`;
-    case "check": return `<ul class="checks${b.one?' one':''}">${b.items.map(i=>`<li><input type="checkbox" data-k="${fid()}" aria-label="${esc(i)}"><span>${i}</span></li>`).join("")}</ul>`;
-    case "words": return b.groups.map(([g,ws]) => `${g?`<div class="words-title">${g}</div>`:""}<div class="words">${ws.map(w=>`<span>${w}</span>`).join("")}</div>`).join("");
+    case "scale": return `<div class="r-scale"><div class="r-row"><span>${b.lo} → ${b.hi}</span><span class="r-dots">${[1,2,3,4,5].map(n=>`<span>${n}</span>`).join("")}</span></div>` +
+      b.items.map(q => { const k = fid(); return `<div class="r-row"><span class="r-q">${q}</span><span class="r-dots" role="radiogroup" aria-label="${esc(q.replace(/<[^>]+>/g,''))}">${[1,2,3,4,5].map(n=>`<label class="r-dot"><input type="radio" name="${k}" value="${n}" data-k="${k}"><span>${n}</span></label>`).join("")}</span></div>`; }).join("") + `</div>`;
+    case "check": return `<ul class="r-checks${b.one?' r-one':''}">${b.items.map(i=>`<li><input type="checkbox" data-k="${fid()}" aria-label="${esc(i)}"><span>${i}</span></li>`).join("")}</ul>`;
+    case "words": return b.groups.map(([g,ws]) => `${g?`<div class="r-words-title">${g}</div>`:""}<div class="r-words">${ws.map(w=>`<span>${w}</span>`).join("")}</div>`).join("");
   }
   return "";
 }
@@ -874,15 +815,15 @@ function openHandout(id, printNow){
   const c = CATS[h.cat];
   $("#sheet").style.setProperty("--cc", c.color);
   $("#sheet").innerHTML = `
-    <div class="sheet-top">
-      <span class="brand"><img src="https://www.smartpsychotherapy.ca/logo.png" alt=""><span><b>کلینیک روان‌درمانی اسمارت</b><small>آنلاین در سراسر انتاریو</small></span></span>
-      <div class="namedate"><label>نام <input data-k="name" aria-label="نام"></label><label>تاریخ <input data-k="date" aria-label="تاریخ"></label></div>
+    <div class="r-sheet-top">
+      <span class="r-sbrand"><img src="../../logo.png" alt=""><span><b>کلینیک روان‌درمانی اسمارت</b><small>آنلاین در سراسر انتاریو</small></span></span>
+      <div class="r-namedate"><label>نام <input data-k="name" aria-label="نام"></label><label>تاریخ <input data-k="date" aria-label="تاریخ"></label></div>
     </div>
-    <span class="tag">${c.name} · ${esc(h.who)} · ${esc(h.time)}</span>
-    <h2 class="title" id="sheetTitle">${esc(h.title)}</h2>
-    <p class="sub">${esc(h.desc)}</p>
+    <span class="r-tag">${c.name} · ${esc(h.who)} · ${esc(h.time)}</span>
+    <h2 class="r-title" id="sheetTitle">${esc(h.title)}</h2>
+    <p class="r-sub">${esc(h.desc)}</p>
     ${h.blocks.map(renderBlock).join("")}
-    <div class="sheet-foot"><span>© کلینیک روان‌درمانی اسمارت · smartpsychotherapy.ca · برای آموزش و خودشناسی؛ جایگزین درمان نیست.</span><span>در بحران؟ با ۹-۸-۸ تماس بگیرید.</span></div>`;
+    <div class="r-sheet-foot"><span>© کلینیک روان‌درمانی اسمارت · smartpsychotherapy.ca · برای آموزش و خودشناسی؛ جایگزین درمان نیست.</span><span>در بحران؟ با ۹-۸-۸ تماس بگیرید.</span></div>`;
   load();
   $("#modal").classList.add("open");
   document.body.style.overflow = "hidden";
@@ -924,14 +865,14 @@ function load(){
     else el.value = v;
   });
 }
-function autosize(el){ if(el.tagName!=="TEXTAREA") return; el.style.height="auto"; el.style.height = Math.max(el.scrollHeight+2, el.classList.contains("cell")?70:0) + "px"; }
+function autosize(el){ if(el.tagName!=="TEXTAREA") return; el.style.height="auto"; el.style.height = Math.max(el.scrollHeight+2, el.classList.contains("r-cell")?70:0) + "px"; }
 function sizeAll(){ $("#sheet").querySelectorAll("textarea").forEach(autosize); }
 function doPrint(){ sizeAll(); document.body.classList.add("printing"); window.print(); }
 window.addEventListener("afterprint", () => document.body.classList.remove("printing"));
 
 /* ---------- Events ---------- */
 document.addEventListener("click", e => {
-  const chip = e.target.closest(".chip");
+  const chip = e.target.closest(".r-chip");
   if (chip){ activeCat = chip.dataset.cat; renderChips(); renderLibrary(); return; }
   const o = e.target.closest("[data-open]"); if (o){ openHandout(o.dataset.open); return; }
   const p = e.target.closest("[data-print]"); if (p){ openHandout(p.dataset.print, true); return; }
@@ -950,11 +891,10 @@ $("#sheet").addEventListener("input", e => { autosize(e.target); clearTimeout(t)
 $("#sheet").addEventListener("change", save);
 document.addEventListener("keydown", e => { if (e.key==="Escape" && current) closeHandout(); });
 $("#q").addEventListener("input", renderLibrary);
-const mb = $(".menu-btn");
-mb.onclick = () => { const open = $("#mainnav").classList.toggle("open"); mb.setAttribute("aria-expanded", open); };
 
 renderChips(); renderLibrary();
 if (location.hash.length > 1 && H.some(h=>h.id===location.hash.slice(1))) openHandout(location.hash.slice(1));
 </script>
+<script src="../../script.js?v=10" defer></script>
 </body>
 </html>
